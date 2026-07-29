@@ -1,0 +1,78 @@
+=================================================================
+  WiFi Device Manager  —  APK KAISE BANAYE (bina Android Studio ke)
+=================================================================
+
+Yeh app ka poora code taiyaar hai. APK "GitHub" ke free servers pe
+apne aap ban jaayega. Aapko sirf files upload karni hain aur ban-i-banayi
+APK download karni hai. Total ~10 minute. Coding ki zaroorat NAHI.
+
+-----------------------------------------------------------------
+ STEP 1 — GitHub account (free, ek baar)
+-----------------------------------------------------------------
+1. https://github.com  pe jao -> "Sign up" -> free account bana lo.
+   (Agar pehle se hai to seedha login karo.)
+
+-----------------------------------------------------------------
+ STEP 2 — Naya repository banao
+-----------------------------------------------------------------
+1. Upar right corner mein "+" -> "New repository".
+2. Repository name: kuch bhi, jaise  wifi-device-manager
+3. "Public" select rakho (private mein bhi chalega).
+4. Neeche "Create repository" dabao.
+
+-----------------------------------------------------------------
+ STEP 3 — Saari files upload karo
+-----------------------------------------------------------------
+1. Nayi repo ke page pe likha hoga:
+   "uploading an existing file"  -> us link pe click karo.
+   (Ya URL: github.com/<tumhara-naam>/wifi-device-manager/upload/main )
+2. Is folder "WiFiDeviceManager_Android" ke ANDAR ki saari files/folders
+   ko drag-and-drop karo (poora andar ka content — app folder,
+   .github folder, build.gradle, settings.gradle, gradle.properties, sab).
+
+   *** ZAROORI: ".github" naam ka folder bhi upload hona chahiye —
+       isi mein build ka setup hai. Windows mein yeh dikh jaayega. ***
+
+3. Neeche green button "Commit changes" dabao.
+
+TIP: Agar drag-drop se folders theek se na chadhein, to GitHub Desktop
+     app (desktop.github.com) se poora folder ek baar mein push kar sakte ho.
+
+-----------------------------------------------------------------
+ STEP 4 — APK apne aap ban raha hai
+-----------------------------------------------------------------
+1. Repo mein upar "Actions" tab pe click karo.
+2. "Build APK" naam ka workflow chal raha hoga (peela dot = running).
+3. 3-5 minute rukо. Green tick (✓) aane ka intezaar karo.
+   (Agar red ✗ aaye to us run pe click karke error ka screenshot
+    mujhe bhej dena — main fix kar dunga.)
+
+-----------------------------------------------------------------
+ STEP 5 — APK download karo
+-----------------------------------------------------------------
+1. Green tick wale build (run) pe click karo.
+2. Neeche "Artifacts" section mein  "WiFiDeviceManager-APK"  dikhega.
+3. Us pe click karke download karo -> ek .zip milegi.
+4. Zip kholo -> andar  "app-debug.apk"  file hai. Yahi aapki app hai.
+
+-----------------------------------------------------------------
+ STEP 6 — Phone mein install
+-----------------------------------------------------------------
+1. app-debug.apk phone mein le jao (WhatsApp/Drive/cable se).
+2. File pe tap karo -> "Unknown sources / Is source ko allow karo"
+   maang sakta hai -> Allow -> Install.
+3. App kholo -> "Scan Network" dabao -> connected devices dikhenge.
+4. Kisi device pe tap = uska MAC copy. "Open Router" = router panel khulega,
+   jahan MAC Filtering se block/unblock karoge.
+
+-----------------------------------------------------------------
+ Zaroori baat (honest note)
+-----------------------------------------------------------------
+- Android 10+ pe security ki wajah se app kuch devices ke MAC "hidden"
+  dikhayega. Un devices ko block karne ke liye "Open Router" dabakar
+  router ke panel se karo — wahan poori list (naam + MAC) milti hai.
+- Block/unblock ka asli kaam hamesha ROUTER karta hai (MAC Filtering).
+  App uska shortcut + device list hai.
+- Yeh sirf apne khud ke WiFi ke liye hai.
+
+Koi step atke to mujhe screenshot bhej dena, main guide kar dunga.
